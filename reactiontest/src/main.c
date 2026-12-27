@@ -24,7 +24,7 @@ static volatile uint32_t press_time;
 
 static void button_input_cb(struct input_event *evt, void *user_data)
 {
-	if (evt->type != INPUT_EV_KEY && !evt->value) {
+	if (evt->type != INPUT_EV_KEY || !evt->value) {
 		return;
 	}
 
