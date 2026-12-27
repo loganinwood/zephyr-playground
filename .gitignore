@@ -1,0 +1,19 @@
+# Zephyr workspace, managed by west
+/.west/
+/zephyr/
+/modules/
+/bootloader/
+/tools/
+/doc/
+
+# Python environment
+/.venv/
+
+# Build output
+build/
+build.*/
+twister-out*/
+
+# Editor files
+*~
+*.swp
